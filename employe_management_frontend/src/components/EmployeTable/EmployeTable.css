@@ -1,0 +1,224 @@
+.employe-table-container {
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+.employe-table {
+  width: 100%;
+  min-width: 950px;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+/* Table Header */
+
+.employe-table th {
+  background-color: #f9fafb;
+  color: #6b7280;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  padding: 15px 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Table Data */
+
+.employe-table td {
+  background-color: white;
+  padding: 16px 20px;
+  border-top: 1px solid #e5e7eb;
+  color: #374151;
+  font-size: 14px;
+}
+
+/* Table Hover */
+
+.employe-table tbody tr {
+  background-color: white;
+}
+
+.employe-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+/* Employee Information */
+
+.employe-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 500;
+}
+
+.employe-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #dbeafe;
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+/* Actions */
+
+.table-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.action-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 6px;
+  color: #6b7280;
+  display: flex;
+  align-items: center;
+}
+
+.action-btn:hover {
+  background-color: #f3f4f6;
+  border-radius: 5px;
+}
+
+.edit-btn {
+  color: #2563eb;
+}
+
+.delete-btn {
+  color: #ef4444;
+}
+
+.view-btn {
+  color: #6b7280;
+}
+
+/* Status */
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status.active {
+  background-color: #dcfce7;
+  color: #16a34a;
+}
+
+.status.on-leave {
+  background-color: #fef3c7;
+  color: #d97706;
+}
+
+
+/* =====================================
+   DARK MODE - EMPLOYEE TABLE
+===================================== */
+
+.dark .employe-table-container,
+.dark-mode .employe-table-container {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+.dark .employe-table,
+.dark-mode .employe-table {
+  background-color: #1e293b !important;
+  color: #f8fafc !important;
+}
+
+.dark .employe-table thead,
+.dark-mode .employe-table thead {
+  background-color: #273449 !important;
+}
+
+.dark .employe-table th,
+.dark-mode .employe-table th {
+  background-color: #273449 !important;
+  color: #cbd5e1 !important;
+  border-color: #334155 !important;
+}
+
+.dark .employe-table tbody,
+.dark-mode .employe-table tbody {
+  background-color: #1e293b !important;
+}
+
+.dark .employe-table tr,
+.dark-mode .employe-table tr {
+  background-color: #1e293b !important;
+}
+
+.dark .employe-table td,
+.dark-mode .employe-table td {
+  background-color: #1e293b !important;
+  color: #f8fafc !important;
+  border-color: #334155 !important;
+}
+
+.dark .employe-table tbody tr:hover,
+.dark-mode .employe-table tbody tr:hover {
+  background-color: #273449 !important;
+}
+
+.dark .employe-table tbody tr:hover td,
+.dark-mode .employe-table tbody tr:hover td {
+  background-color: #273449 !important;
+}
+
+/* Avatar */
+
+.dark .employe-avatar,
+.dark-mode .employe-avatar {
+  background-color: #334155 !important;
+  color: #60a5fa !important;
+}
+
+/* Action buttons */
+
+.dark .action-btn,
+.dark-mode .action-btn {
+  color: #cbd5e1 !important;
+}
+
+.dark .action-btn:hover,
+.dark-mode .action-btn:hover {
+  background-color: #334155 !important;
+}
+
+.dark .edit-btn,
+.dark-mode .edit-btn {
+  color: #60a5fa !important;
+}
+
+.dark .delete-btn,
+.dark-mode .delete-btn {
+  color: #f87171 !important;
+}
+
+.dark .view-btn,
+.dark-mode .view-btn {
+  color: #cbd5e1 !important;
+}
+
+/* Status */
+
+.dark .status.active,
+.dark-mode .status.active {
+  background-color: #064e3b !important;
+  color: #86efac !important;
+}
+
+.dark .status.on-leave,
+.dark-mode .status.on-leave {
+  background-color: #78350f !important;
+  color: #fde68a !important;
+}

@@ -1,0 +1,183 @@
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 270px;
+  min-width: 270px;
+
+  height: 100vh;
+
+  padding: 20px 14px;
+
+  box-sizing: border-box;
+
+  background: linear-gradient(
+    180deg,
+    #164e63 0%,
+    #155e75 50%,
+    #0f766e 100%
+  );
+
+  overflow-y: auto;
+
+  display: flex;
+  flex-direction: column;
+
+  z-index: 200;
+}
+
+
+/* =========================
+   LOGO
+========================= */
+
+.sidebar-logo {
+  width: 100%;
+
+  height: 130px;
+
+  margin-bottom: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  border-radius: 14px;
+
+  background: #ffffff;
+
+  padding: 10px;
+
+  box-sizing: border-box;
+}
+
+.sidebar-logo img {
+  width: 80%;
+  max-width: 180px;
+
+  height: 100%;
+
+  object-fit: contain;
+
+  display: block;
+}
+
+
+/* =========================
+   MENU
+========================= */
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+
+  width: 100%;
+}
+
+
+/* =========================
+   MENU ITEM
+========================= */
+
+.sidebar-item {
+  width: 100%;
+
+  min-height: 54px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 0 18px;
+
+  border-radius: 12px;
+
+  box-sizing: border-box;
+
+  background: transparent;
+
+  color: #e5f3f2;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  text-align: left;
+
+  text-decoration: none;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+
+/* =========================
+   REMOVE LINK UNDERLINE
+========================= */
+
+.sidebar-item:link,
+.sidebar-item:visited,
+.sidebar-item:hover,
+.sidebar-item:active {
+  text-decoration: none;
+}
+
+
+/* =========================
+   HOVER
+========================= */
+
+.sidebar-item:hover {
+  background: rgba(255, 255, 255, 0.12);
+
+  color: #ffffff;
+
+  transform: translateX(3px);
+}
+
+
+/* =========================
+   ACTIVE MENU
+========================= */
+
+.sidebar-item.active {
+  background: #ffffff;
+
+  color: #155e75;
+
+  box-shadow:
+    0 6px 18px
+    rgba(0, 0, 0, 0.18);
+}
+
+
+/* =========================
+   ICON
+========================= */
+
+.sidebar-item svg {
+  flex-shrink: 0;
+}
+
+
+/* =========================
+   TEXT
+========================= */
+
+.sidebar-item span {
+  white-space: nowrap;
+}

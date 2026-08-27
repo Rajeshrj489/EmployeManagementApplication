@@ -1,0 +1,630 @@
+/* ================================
+   Dashboard
+================================ */
+
+.dashboard {
+  width: 100%;
+  padding: 28px;
+  box-sizing: border-box;
+}
+
+
+/* ================================
+   Dashboard Header
+================================ */
+
+.dashboard-header {
+  margin-bottom: 28px;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  color: #26384f;
+}
+
+.dashboard-header p {
+  margin: 8px 0 0;
+  font-size: 16px;
+  color: #66758a;
+}
+
+
+/* ================================
+   Statistics Cards
+================================ */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 110px;
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-sizing: border-box;
+}
+
+.stat-icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 14px;
+}
+
+.stat-card p {
+  margin: 0 0 5px;
+  font-size: 15px;
+  color: #64748b;
+}
+
+.stat-card h2 {
+  margin: 0;
+  font-size: 28px;
+  color: #26384f;
+}
+
+.stat-card span {
+  display: block;
+  margin-top: 5px;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+
+/* ================================
+   Statistics Icon Colors
+================================ */
+
+.total-icon {
+  background: #edf4ff;
+  color: #2563eb;
+}
+
+.active-icon {
+  background: #eafaf4;
+  color: #1d9b70;
+}
+
+.leave-icon {
+  background: #fff5e8;
+  color: #f97316;
+}
+
+.department-icon {
+  background: #f3efff;
+  color: #7c3aed;
+}
+
+
+/* ================================
+   Recent Activity + Quick Actions
+================================ */
+
+.dashboard-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+  align-items: stretch;
+}
+
+.recent-activity-card,
+.quick-actions-card,
+.activity-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 26px;
+  box-sizing: border-box;
+}
+
+
+/* Equal height cards */
+
+.recent-activity-card,
+.quick-actions-card {
+  min-height: 350px;
+}
+
+
+/* ================================
+   Card Header
+================================ */
+
+.activity-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #edf1f5;
+}
+
+.activity-header h2,
+.quick-actions-header h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #26384f;
+}
+
+.activity-header p,
+.quick-actions-header p {
+  margin: 6px 0 0;
+  font-size: 15px;
+  color: #718096;
+}
+
+.quick-actions-header {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #edf1f5;
+}
+
+
+/* ================================
+   Recent Activity
+================================ */
+
+.activity-list {
+  width: 100%;
+}
+
+.activity-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 0;
+  border-bottom: 1px solid #edf1f5;
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.activity-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.blue-dot {
+  background: #2563eb;
+}
+
+.green-dot {
+  background: #10b981;
+}
+
+.orange-dot {
+  background: #f59e0b;
+}
+
+.activity-content {
+  flex: 1;
+}
+
+.activity-content h4 {
+  margin: 0 0 5px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.activity-content p {
+  margin: 0;
+  font-size: 14px;
+  color: #718096;
+}
+
+.activity-item span {
+  font-size: 14px;
+  color: #94a3b8;
+  white-space: nowrap;
+}
+
+
+/* ================================
+   Quick Actions
+================================ */
+
+.quick-actions-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.quick-action {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 0;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #edf1f5;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.quick-action:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.quick-action:hover {
+  transform: translateX(5px);
+}
+
+.quick-action-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 14px;
+}
+
+.add-action {
+  background: #edf4ff;
+  color: #2563eb;
+}
+
+.attendance-action {
+  background: #eafaf4;
+  color: #0f9d72;
+}
+
+.project-action {
+  background: #fff5e8;
+  color: #f97316;
+}
+
+.quick-action h3 {
+  margin: 0 0 5px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.quick-action span {
+  font-size: 14px;
+  color: #718096;
+}
+
+
+/* ================================
+   Recent Joined Employees
+================================ */
+
+.recent-joined-card {
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.recent-employes-list {
+  width: 100%;
+}
+
+.recent-employe {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 0;
+  border-bottom: 1px solid #edf1f5;
+}
+
+.recent-employe:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.recent-avatar {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #edf4ff;
+  color: #2563eb;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.recent-employe-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.recent-employe-info h3 {
+  margin: 0 0 5px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.recent-employe-info p {
+  margin: 0;
+  font-size: 14px;
+  color: #718096;
+}
+
+.recent-date {
+  margin-left: auto;
+  font-size: 14px;
+  color: #64748b;
+  white-space: nowrap;
+}
+
+.no-employes {
+  padding: 25px 0 5px;
+  text-align: center;
+  color: #94a3b8;
+}
+
+
+/* ================================
+   Responsive
+================================ */
+
+@media (max-width: 1200px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+@media (max-width: 900px) {
+  .dashboard-bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .recent-activity-card,
+  .quick-actions-card {
+    min-height: auto;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .dashboard {
+    padding: 18px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 26px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .stat-card {
+    padding: 18px;
+  }
+
+  .recent-activity-card,
+  .quick-actions-card,
+  .activity-card {
+    padding: 20px;
+  }
+
+  .activity-item {
+    align-items: flex-start;
+  }
+
+  .activity-item span {
+    font-size: 12px;
+  }
+
+  .recent-employe {
+    gap: 12px;
+  }
+
+  .recent-date {
+    font-size: 12px;
+  }
+}
+
+
+/* =================================
+   DASHBOARD DARK MODE
+================================= */
+
+.dark-mode .dashboard {
+  background: #111827;
+  color: #f8fafc;
+}
+
+
+/* Dashboard Heading */
+
+.dark-mode .dashboard-header h1 {
+  color: #f8fafc;
+}
+
+.dark-mode .dashboard-header p {
+  color: #94a3b8;
+}
+
+
+/* =================================
+   STATISTICS CARDS
+================================= */
+
+.dark-mode .stat-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.dark-mode .stat-card p {
+  color: #94a3b8;
+}
+
+.dark-mode .stat-card h2 {
+  color: #f8fafc;
+}
+
+.dark-mode .stat-card span {
+  color: #64748b;
+}
+
+
+/* =================================
+   RECENT ACTIVITY
+================================= */
+
+.dark-mode .recent-activity-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.dark-mode .recent-activity-card h2 {
+  color: #f8fafc;
+}
+
+.dark-mode .activity-header p {
+  color: #94a3b8;
+}
+
+.dark-mode .activity-header {
+  border-color: #334155;
+}
+
+.dark-mode .activity-item {
+  border-color: #334155;
+}
+
+.dark-mode .activity-content h4 {
+  color: #e2e8f0;
+}
+
+.dark-mode .activity-content p {
+  color: #94a3b8;
+}
+
+.dark-mode .activity-item span {
+  color: #64748b;
+}
+
+
+/* =================================
+   QUICK ACTIONS
+================================= */
+
+.dark-mode .quick-actions-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.dark-mode .quick-actions-card h2 {
+  color: #f8fafc;
+}
+
+.dark-mode .quick-actions-header p {
+  color: #94a3b8;
+}
+
+.dark-mode .quick-actions-header {
+  border-color: #334155;
+}
+
+.dark-mode .quick-action {
+  background: transparent;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+.dark-mode .quick-action:hover {
+  background: #273449;
+}
+
+.dark-mode .quick-action h3 {
+  color: #f8fafc;
+}
+
+.dark-mode .quick-action span {
+  color: #94a3b8;
+}
+
+
+/* =================================
+   RECENT JOINED EMPLOYEES
+================================= */
+
+.dark-mode .activity-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.dark-mode .activity-card h2 {
+  color: #f8fafc;
+}
+
+.dark-mode .recent-employe {
+  border-color: #334155;
+}
+
+.dark-mode .recent-employe-info h3 {
+  color: #f8fafc;
+}
+
+.dark-mode .recent-employe-info p {
+  color: #94a3b8;
+}
+
+.dark-mode .recent-date {
+  color: #94a3b8;
+}
+
+.dark-mode .recent-avatar {
+  background: #334155;
+  color: #93c5fd;
+}
+
+.dark-mode .no-employes {
+  color: #94a3b8;
+}
+.delete-activity-btn {
+  border: none;
+  background: transparent;
+  color: #ef4444;
+  cursor: pointer;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  opacity: 0;
+  transition: 0.2s ease;
+}
+
+.activity-item:hover .delete-activity-btn {
+  opacity: 1;
+}
+
+.delete-activity-btn:hover {
+  background: #fee2e2;
+}
+
+.dark-mode .delete-activity-btn:hover {
+  background: #3f1d1d;
+}

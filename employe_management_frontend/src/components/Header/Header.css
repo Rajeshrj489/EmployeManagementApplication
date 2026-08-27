@@ -1,0 +1,305 @@
+/* =========================
+   HEADER
+========================= */
+
+.main-header {
+  position: fixed;
+
+  top: 0;
+  left: 300px;
+  right: 0;
+
+  height: 125px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 48px;
+
+  background: #ffffff;
+
+  border-bottom: 1px solid #e2e8f0;
+
+  box-sizing: border-box;
+
+  z-index: 100;
+}
+
+
+/* =========================
+   HEADER WELCOME
+========================= */
+
+.header-welcome h2 {
+  margin: 0;
+
+  font-size: 32px;
+  font-weight: 700;
+
+  color: #26364a;
+}
+
+.header-welcome p {
+  margin: 8px 0 0;
+
+  font-size: 17px;
+
+  color: #64748b;
+}
+
+
+/* =========================
+   HEADER ACTIONS
+========================= */
+
+.header-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 20px;
+}
+
+
+/* =========================
+   PROFILE WRAPPER
+========================= */
+
+.profile-wrapper {
+  position: relative;
+}
+
+
+/* =========================
+   PROFILE BUTTON
+========================= */
+
+.profile-button {
+  width: 62px;
+  height: 62px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #d8e0ea;
+  border-radius: 50%;
+
+  background: #f8fafc;
+
+  color: #315eae;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.profile-button:hover,
+.profile-button.active {
+  border-color: #315eae;
+
+  background: #eef4ff;
+}
+
+
+/* =========================
+   PROFILE DROPDOWN
+========================= */
+
+.profile-dropdown {
+  position: absolute;
+
+  top: 76px;
+  right: 0;
+
+  width: 350px;
+
+  padding: 18px;
+
+  background: #ffffff;
+
+  border: 1px solid #dbe3ed;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 20px 50px rgba(15, 23, 42, 0.18);
+
+  box-sizing: border-box;
+
+  z-index: 1000;
+
+  animation: dropdownAnimation 0.2s ease;
+}
+
+
+/* =========================
+   DROPDOWN ANIMATION
+========================= */
+
+@keyframes dropdownAnimation {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* =========================
+   PROFILE INFORMATION
+========================= */
+
+.profile-info {
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+
+  padding: 10px;
+}
+
+.profile-avatar {
+  width: 62px;
+  height: 62px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #4f7edb,
+    #1d4fa3
+  );
+
+  color: #ffffff;
+
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.profile-info h3 {
+  margin: 0;
+
+  font-size: 20px;
+
+  color: #1e293b;
+}
+
+.profile-info p {
+  margin: 5px 0 0;
+
+  font-size: 15px;
+
+  color: #64748b;
+}
+
+
+/* =========================
+   DROPDOWN DIVIDER
+========================= */
+
+.dropdown-line {
+  height: 1px;
+
+  margin: 14px 0;
+
+  background: #e2e8f0;
+}
+
+
+/* =========================
+   DROPDOWN ITEMS
+========================= */
+
+.dropdown-item {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 15px 12px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: transparent;
+
+  color: #475569;
+
+  font-size: 17px;
+
+  cursor: pointer;
+
+  text-align: left;
+
+  transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background: #f1f5f9;
+
+  color: #1e293b;
+}
+
+
+/* =========================
+   LOGOUT
+========================= */
+
+.logout-item {
+  color: #dc2626;
+}
+
+.logout-item:hover {
+  background: #fef2f2;
+
+  color: #dc2626;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  .main-header {
+    left: 0;
+
+    height: auto;
+    min-height: 100px;
+
+    padding: 20px 24px;
+  }
+
+  .header-welcome h2 {
+    font-size: 26px;
+  }
+
+  .header-welcome p {
+    font-size: 15px;
+  }
+
+  .profile-button {
+    width: 52px;
+    height: 52px;
+  }
+
+  .profile-dropdown {
+    width: 300px;
+
+    top: 65px;
+  }
+}

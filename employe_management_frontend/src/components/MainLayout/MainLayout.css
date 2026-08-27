@@ -1,0 +1,49 @@
+/* =========================
+   MAIN APPLICATION LAYOUT
+========================= */
+
+.app-layout {
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+
+/* =========================
+   MAIN SECTION
+========================= */
+
+.main-section {
+  margin-left: 300px;
+  min-height: 100vh;
+}
+
+
+/* =========================
+   PAGE CONTENT
+========================= */
+
+.main-content {
+  min-height: 100vh;
+  padding-top: 125px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.app-layout {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.main-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
